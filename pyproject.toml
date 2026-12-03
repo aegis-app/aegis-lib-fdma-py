@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-lib-fdma"
+version = "0.1.0"
+description = "消防庁の被害報 (災害情報) の取り込みライブラリ (Python 版、Aegis ハブ種別ライブラリ)"
+requires-python = ">=3.11"
+dependencies = ["aegis-lib-core>=0.1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

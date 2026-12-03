@@ -1,0 +1,555 @@
+{
+  "title": "令和8年8月27日からの大雨、令和8年台風第24号及び前線による大雨被害及び消防機関等の対応状況（第36報）",
+  "titleCore": "令和8年8月27日からの大雨、令和8年台風第24号及び前線による大雨被害及び消防機関等の対応状況",
+  "reportNo": 36,
+  "publishedAt": "2026-11-18T17:00:00+09:00",
+  "issuer": "消防庁応急対策室",
+  "areas": [
+    "青森県",
+    "秋田県",
+    "福島県",
+    "茨城県",
+    "栃木県",
+    "千葉県",
+    "東京都",
+    "富山県",
+    "石川県",
+    "福井県",
+    "山梨県",
+    "長野県",
+    "岐阜県",
+    "愛知県",
+    "三重県",
+    "大阪府",
+    "兵庫県",
+    "和歌山県",
+    "島根県",
+    "香川県",
+    "鹿児島県",
+    "鳥取県",
+    "沖縄県"
+  ],
+  "damage": {
+    "prefectures": [
+      {
+        "name": "青森県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": 1,
+        "injuredTotal": 1,
+        "humanTotal": 1,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": 30,
+        "housesFloodAbove": 6,
+        "housesFloodBelow": 122,
+        "housesPartial": 2,
+        "housesTotal": 160
+      },
+      {
+        "name": "秋田県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": 1,
+        "housesFloodAbove": 1,
+        "housesFloodBelow": 22,
+        "housesPartial": 2,
+        "housesTotal": 26
+      },
+      {
+        "name": "福島県",
+        "deaths": 1,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": 1,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": null,
+        "housesFloodBelow": 5,
+        "housesPartial": null,
+        "housesTotal": 5
+      },
+      {
+        "name": "茨城県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": 1,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": 1,
+        "housesFloodBelow": 59,
+        "housesPartial": null,
+        "housesTotal": 61
+      },
+      {
+        "name": "栃木県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": null,
+        "housesFloodBelow": 2,
+        "housesPartial": null,
+        "housesTotal": 2
+      },
+      {
+        "name": "千葉県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": 2,
+        "injuredTotal": 2,
+        "humanTotal": 2,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": 3,
+        "housesFloodAbove": 4,
+        "housesFloodBelow": 12,
+        "housesPartial": 7,
+        "housesTotal": 26
+      },
+      {
+        "name": "東京都",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": 4,
+        "housesFloodBelow": 4,
+        "housesPartial": 1,
+        "housesTotal": 9
+      },
+      {
+        "name": "富山県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": 8,
+        "housesHalfDestroyed": 226,
+        "housesFloodAbove": 52,
+        "housesFloodBelow": 651,
+        "housesPartial": 96,
+        "housesTotal": 1033
+      },
+      {
+        "name": "石川県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": 7,
+        "injuredTotal": 7,
+        "humanTotal": 7,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": 180,
+        "housesFloodBelow": 432,
+        "housesPartial": null,
+        "housesTotal": 612
+      },
+      {
+        "name": "福井県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": 3,
+        "injuredTotal": 3,
+        "humanTotal": 3,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": 223,
+        "housesFloodBelow": 1387,
+        "housesPartial": 3,
+        "housesTotal": 1613
+      },
+      {
+        "name": "山梨県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": null,
+        "housesFloodBelow": 1,
+        "housesPartial": null,
+        "housesTotal": 1
+      },
+      {
+        "name": "長野県",
+        "deaths": 1,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": 1,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": 1,
+        "housesFloodBelow": 3,
+        "housesPartial": null,
+        "housesTotal": 4
+      },
+      {
+        "name": "岐阜県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": 1,
+        "injuredTotal": 1,
+        "humanTotal": 1,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": 5,
+        "housesFloodBelow": 3,
+        "housesPartial": 1,
+        "housesTotal": 9
+      },
+      {
+        "name": "愛知県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": 38,
+        "injuredTotal": 38,
+        "humanTotal": 38,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": 396,
+        "housesFloodBelow": 605,
+        "housesPartial": 10,
+        "housesTotal": 1011
+      },
+      {
+        "name": "三重県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": 1,
+        "injuredTotal": 1,
+        "humanTotal": 1,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": 6,
+        "housesFloodBelow": 1,
+        "housesPartial": null,
+        "housesTotal": 7
+      },
+      {
+        "name": "大阪府",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": 4,
+        "housesFloodBelow": 5,
+        "housesPartial": 1,
+        "housesTotal": 10
+      },
+      {
+        "name": "兵庫県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": 5,
+        "housesFloodBelow": 50,
+        "housesPartial": null,
+        "housesTotal": 55
+      },
+      {
+        "name": "和歌山県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": 1,
+        "injuredTotal": 1,
+        "humanTotal": 1,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": null,
+        "housesFloodBelow": 6,
+        "housesPartial": null,
+        "housesTotal": 6
+      },
+      {
+        "name": "島根県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": null,
+        "housesFloodBelow": 6,
+        "housesPartial": null,
+        "housesTotal": 6
+      },
+      {
+        "name": "香川県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": null,
+        "housesFloodBelow": 1,
+        "housesPartial": null,
+        "housesTotal": 1
+      },
+      {
+        "name": "鹿児島県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": null,
+        "injuredTotal": null,
+        "humanTotal": null,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": null,
+        "housesFloodBelow": 1,
+        "housesPartial": 2,
+        "housesTotal": 3
+      }
+    ],
+    "total": {
+      "name": "合計",
+      "deaths": 2,
+      "deathsRelated": null,
+      "missing": null,
+      "injuredSerious": null,
+      "injuredMinor": 54,
+      "injuredTotal": 54,
+      "humanTotal": 56,
+      "housesDestroyed": 9,
+      "housesHalfDestroyed": 260,
+      "housesFloodAbove": 888,
+      "housesFloodBelow": 3378,
+      "housesPartial": 125,
+      "housesTotal": 4660
+    }
+  },
+  "evacuation": {
+    "note": null,
+    "prefectures": [
+      {
+        "name": "静岡県",
+        "emergencyMunicipalities": null,
+        "emergencyHouseholds": null,
+        "emergencyPersons": null,
+        "instructionMunicipalities": 1,
+        "instructionHouseholds": 3,
+        "instructionPersons": 7
+      },
+      {
+        "name": "大分県",
+        "emergencyMunicipalities": null,
+        "emergencyHouseholds": null,
+        "emergencyPersons": null,
+        "instructionMunicipalities": 1,
+        "instructionHouseholds": 3,
+        "instructionPersons": 11
+      }
+    ],
+    "total": {
+      "name": "合計",
+      "emergencyMunicipalities": null,
+      "emergencyHouseholds": null,
+      "emergencyPersons": null,
+      "instructionMunicipalities": 2,
+      "instructionHouseholds": 6,
+      "instructionPersons": 18
+    }
+  },
+  "hq": [
+    {
+      "prefecture": "福島県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "9月6日15時55分",
+        "atIso": "2026-09-06T15:55:00+09:00"
+      },
+      "abolished": {
+        "text": "9月7日15時0分",
+        "atIso": "2026-09-07T15:00:00+09:00"
+      }
+    },
+    {
+      "prefecture": "富山県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "8月27日2時58分",
+        "atIso": "2026-08-27T02:58:00+09:00"
+      },
+      "abolished": {
+        "text": "9月30日14時20分",
+        "atIso": "2026-09-30T14:20:00+09:00"
+      }
+    },
+    {
+      "prefecture": "石川県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "8月27日3時8分",
+        "atIso": "2026-08-27T03:08:00+09:00"
+      },
+      "abolished": {
+        "text": "9月30日17時0分",
+        "atIso": "2026-09-30T17:00:00+09:00"
+      }
+    },
+    {
+      "prefecture": "福井県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "8月30日4時30分",
+        "atIso": "2026-08-30T04:30:00+09:00"
+      },
+      "abolished": {
+        "text": "9月18日17時0分",
+        "atIso": "2026-09-18T17:00:00+09:00"
+      }
+    },
+    {
+      "prefecture": "岐阜県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "9月8日15時30分",
+        "atIso": "2026-09-08T15:30:00+09:00"
+      },
+      "abolished": {
+        "text": "9月10日9時0分",
+        "atIso": "2026-09-10T09:00:00+09:00"
+      }
+    },
+    {
+      "prefecture": "愛知県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "9月8日14時43分",
+        "atIso": "2026-09-08T14:43:00+09:00"
+      },
+      "abolished": {
+        "text": "10月16日15時30分",
+        "atIso": "2026-10-16T15:30:00+09:00"
+      }
+    },
+    {
+      "prefecture": "三重県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "9月8日14時29分",
+        "atIso": "2026-09-08T14:29:00+09:00"
+      },
+      "abolished": {
+        "text": "9月8日21時30分",
+        "atIso": "2026-09-08T21:30:00+09:00"
+      }
+    },
+    {
+      "prefecture": "和歌山県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "9月8日17時30分",
+        "atIso": "2026-09-08T17:30:00+09:00"
+      },
+      "abolished": {
+        "text": "9月8日18時40分",
+        "atIso": "2026-09-08T18:40:00+09:00"
+      }
+    },
+    {
+      "prefecture": "鳥取県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "9月4日2時52分",
+        "atIso": "2026-09-04T02:52:00+09:00"
+      },
+      "abolished": {
+        "text": "9月4日19時0分",
+        "atIso": "2026-09-04T19:00:00+09:00"
+      }
+    },
+    {
+      "prefecture": "鹿児島県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "9月4日20時0分",
+        "atIso": "2026-09-04T20:00:00+09:00"
+      },
+      "abolished": {
+        "text": "9月7日17時0分",
+        "atIso": "2026-09-07T17:00:00+09:00"
+      }
+    },
+    {
+      "prefecture": "沖縄県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "9月5日20時28分",
+        "atIso": "2026-09-05T20:28:00+09:00"
+      },
+      "abolished": {
+        "text": "9月6日6時15分",
+        "atIso": "2026-09-06T06:15:00+09:00"
+      }
+    }
+  ],
+  "time": "2026-11-18T17:00:00+09:00"
+}

@@ -1,0 +1,100 @@
+{
+  "title": "愛知県東部を震源とする地震による被害及び消防機関等の対応状況（第4報）",
+  "titleCore": "愛知県東部を震源とする地震による被害及び消防機関等の対応状況",
+  "reportNo": 4,
+  "publishedAt": "2026-11-16T17:00:00+09:00",
+  "issuer": "消防庁応急対策室",
+  "areas": [
+    "長野県",
+    "静岡県",
+    "愛知県"
+  ],
+  "damage": {
+    "prefectures": [
+      {
+        "name": "長野県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": 1,
+        "injuredTotal": 1,
+        "humanTotal": 1,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": null,
+        "housesFloodBelow": null,
+        "housesPartial": null,
+        "housesTotal": null
+      },
+      {
+        "name": "静岡県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": null,
+        "injuredMinor": 4,
+        "injuredTotal": 4,
+        "humanTotal": 4,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": null,
+        "housesFloodBelow": null,
+        "housesPartial": null,
+        "housesTotal": null
+      },
+      {
+        "name": "愛知県",
+        "deaths": null,
+        "deathsRelated": null,
+        "missing": null,
+        "injuredSerious": 1,
+        "injuredMinor": 20,
+        "injuredTotal": 21,
+        "humanTotal": 21,
+        "housesDestroyed": null,
+        "housesHalfDestroyed": null,
+        "housesFloodAbove": null,
+        "housesFloodBelow": null,
+        "housesPartial": 3,
+        "housesTotal": 3
+      }
+    ],
+    "total": {
+      "name": "合計",
+      "deaths": null,
+      "deathsRelated": null,
+      "missing": null,
+      "injuredSerious": 1,
+      "injuredMinor": 25,
+      "injuredTotal": 26,
+      "humanTotal": 26,
+      "housesDestroyed": null,
+      "housesHalfDestroyed": null,
+      "housesFloodAbove": null,
+      "housesFloodBelow": null,
+      "housesPartial": 3,
+      "housesTotal": 3
+    }
+  },
+  "evacuation": {
+    "note": null,
+    "prefectures": [],
+    "total": null
+  },
+  "hq": [
+    {
+      "prefecture": "愛知県",
+      "body": "災害対策本部",
+      "established": {
+        "text": "11月8日1時4分",
+        "atIso": "2026-11-08T01:04:00+09:00"
+      },
+      "abolished": {
+        "text": "11月16日0時0分",
+        "atIso": "2026-11-16T00:00:00+09:00"
+      }
+    }
+  ],
+  "time": "2026-11-16T17:00:00+09:00"
+}
