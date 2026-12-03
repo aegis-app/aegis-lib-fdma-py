@@ -6,9 +6,9 @@ Node 版 aegis-lib-fdma の types.ts の移植。属性は snake_case
 
 📌 封筒 (id / source / sources / received_at / updated_at) は
 ハブ側が付けるため、下書き (FdmaDraft) には含めない。kind
-"fdma-report" と経路 "fdma" は aegis-lib-core の語彙に未収録
-(v0.1.1 時点) で、ハブ組み込みの段で core へ追加する前提
-(DESIGN.md 参照)。
+"fdma-report" と経路 "fdma" は aegis-lib-core v0.2.0 で
+語彙へ収録済み (v0.1.0 時点では未収録だった。DESIGN.md
+§6 参照)。
 """
 
 from __future__ import annotations
