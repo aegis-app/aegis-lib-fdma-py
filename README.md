@@ -10,7 +10,7 @@ Node 版 `aegis-lib-fdma` の Python 移植で、標準ライブラリ
 のみで実装している (PDF 抽出も zlib を使う最小解釈器を
 内蔵)。公開 API は Node 版と揃え、同一フィクスチャに対する
 出力の一致を契約テストで固定している (二言語方針は
-`../SPLIT-PLAN.md` §7)。
+`https://github.com/aegis-app/aegis-lib-core/blob/main/SPLIT-PLAN.md` §7)。
 
 - 変換 (`convert`): 索引 HTML の解釈と、被害報 PDF の座標
   ベース解釈。解釈健全性 (parse-health) を満たさない文書は
