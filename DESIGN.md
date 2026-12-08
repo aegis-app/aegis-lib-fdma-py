@@ -1,6 +1,6 @@
 # aegis-lib-fdma-py 設計記録
 
-消防庁被害報 (種別 `fdma-report`、Aegis ファミリー22番目の
+消防庁被害報 (種別 `fdma-report`、Aegis ファミリー26番目の
 種別) の取り込みライブラリ (Python 版) の設計。Node 版
 (aegis-lib-fdma) と共通の設計であり、出典調査・イベント
 モデル・判断の根拠をここに集約する。ハブへの組み込みは別段で行い、
